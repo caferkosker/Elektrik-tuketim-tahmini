@@ -1,0 +1,10 @@
+python-dotenv
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+requests
+eptr2
+holidays
+python-dotenv
